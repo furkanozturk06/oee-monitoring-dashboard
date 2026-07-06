@@ -1,0 +1,12 @@
+# Veritabani kimlik bilgileri - commit edilmez. db_config.example.php dosyasini kopyalayin.
+db_config.php
+
+# Bagimliliklar ve gecici dosyalar
+node_modules/
+*.log
+.vscode/
+*.session.sql
+
+# Python bytecode
+__pycache__/
+*.pyc
